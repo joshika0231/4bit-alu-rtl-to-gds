@@ -1,7 +1,7 @@
 
 # 4-Bit Registered ALU — Complete RTL-to-GDSII Design Flow
 Start to end implementation of a **4-bit Arithmetic logic unit** with the **Nangate 45nm Open Cell Library**.
-From behavioral Verilog RTL with 100% code-coverage verification to logic synthesis, static timing/power sign-off, and physical GDSII layout everything were designed and verified using open-source EDA tools.
+From behavioral Verilog RTL with 100% code-coverage verification to logic synthesis, static timing/power sign-off, and physical GDSII layout everything was designed and verified using open-source EDA tools.
 
 ---
 
