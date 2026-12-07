@@ -1,0 +1,343 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN alu_4bit ;
+UNITS DISTANCE MICRONS 2000 ;
+DIEAREA ( 0 0 ) ( 60000 60000 ) ;
+ROW ROW_0 FreePDK45_38x28_10R_NP_162NW_34O 6080 8400 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_1 FreePDK45_38x28_10R_NP_162NW_34O 6080 11200 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_2 FreePDK45_38x28_10R_NP_162NW_34O 6080 14000 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_3 FreePDK45_38x28_10R_NP_162NW_34O 6080 16800 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_4 FreePDK45_38x28_10R_NP_162NW_34O 6080 19600 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_5 FreePDK45_38x28_10R_NP_162NW_34O 6080 22400 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_6 FreePDK45_38x28_10R_NP_162NW_34O 6080 25200 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_7 FreePDK45_38x28_10R_NP_162NW_34O 6080 28000 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_8 FreePDK45_38x28_10R_NP_162NW_34O 6080 30800 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_9 FreePDK45_38x28_10R_NP_162NW_34O 6080 33600 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_10 FreePDK45_38x28_10R_NP_162NW_34O 6080 36400 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_11 FreePDK45_38x28_10R_NP_162NW_34O 6080 39200 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_12 FreePDK45_38x28_10R_NP_162NW_34O 6080 42000 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_13 FreePDK45_38x28_10R_NP_162NW_34O 6080 44800 FS DO 126 BY 1 STEP 380 0 ;
+ROW ROW_14 FreePDK45_38x28_10R_NP_162NW_34O 6080 47600 N DO 126 BY 1 STEP 380 0 ;
+ROW ROW_15 FreePDK45_38x28_10R_NP_162NW_34O 6080 50400 FS DO 126 BY 1 STEP 380 0 ;
+TRACKS X 190 DO 158 STEP 380 LAYER metal1 ;
+TRACKS Y 140 DO 214 STEP 280 LAYER metal1 ;
+TRACKS X 190 DO 158 STEP 380 LAYER metal2 ;
+TRACKS Y 140 DO 214 STEP 280 LAYER metal2 ;
+TRACKS X 190 DO 158 STEP 380 LAYER metal3 ;
+TRACKS Y 140 DO 214 STEP 280 LAYER metal3 ;
+TRACKS X 190 DO 107 STEP 560 LAYER metal4 ;
+TRACKS Y 140 DO 107 STEP 560 LAYER metal4 ;
+TRACKS X 190 DO 107 STEP 560 LAYER metal5 ;
+TRACKS Y 140 DO 107 STEP 560 LAYER metal5 ;
+TRACKS X 190 DO 107 STEP 560 LAYER metal6 ;
+TRACKS Y 140 DO 107 STEP 560 LAYER metal6 ;
+TRACKS X 1790 DO 37 STEP 1600 LAYER metal7 ;
+TRACKS Y 1740 DO 37 STEP 1600 LAYER metal7 ;
+TRACKS X 1790 DO 37 STEP 1600 LAYER metal8 ;
+TRACKS Y 1740 DO 37 STEP 1600 LAYER metal8 ;
+TRACKS X 3390 DO 18 STEP 3200 LAYER metal9 ;
+TRACKS Y 3340 DO 18 STEP 3200 LAYER metal9 ;
+TRACKS X 3390 DO 18 STEP 3200 LAYER metal10 ;
+TRACKS Y 3340 DO 18 STEP 3200 LAYER metal10 ;
+COMPONENTS 115 ;
+    - PHY_EDGE_ROW_0_Left_16 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 8400 ) N ;
+    - PHY_EDGE_ROW_0_Right_0 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 8400 ) FN ;
+    - PHY_EDGE_ROW_10_Left_26 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 36400 ) N ;
+    - PHY_EDGE_ROW_10_Right_10 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 36400 ) FN ;
+    - PHY_EDGE_ROW_11_Left_27 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 39200 ) FS ;
+    - PHY_EDGE_ROW_11_Right_11 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 39200 ) S ;
+    - PHY_EDGE_ROW_12_Left_28 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 42000 ) N ;
+    - PHY_EDGE_ROW_12_Right_12 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 42000 ) FN ;
+    - PHY_EDGE_ROW_13_Left_29 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 44800 ) FS ;
+    - PHY_EDGE_ROW_13_Right_13 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 44800 ) S ;
+    - PHY_EDGE_ROW_14_Left_30 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 47600 ) N ;
+    - PHY_EDGE_ROW_14_Right_14 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 47600 ) FN ;
+    - PHY_EDGE_ROW_15_Left_31 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 50400 ) FS ;
+    - PHY_EDGE_ROW_15_Right_15 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 50400 ) S ;
+    - PHY_EDGE_ROW_1_Left_17 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 11200 ) FS ;
+    - PHY_EDGE_ROW_1_Right_1 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 11200 ) S ;
+    - PHY_EDGE_ROW_2_Left_18 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 14000 ) N ;
+    - PHY_EDGE_ROW_2_Right_2 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 14000 ) FN ;
+    - PHY_EDGE_ROW_3_Left_19 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 16800 ) FS ;
+    - PHY_EDGE_ROW_3_Right_3 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 16800 ) S ;
+    - PHY_EDGE_ROW_4_Left_20 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 19600 ) N ;
+    - PHY_EDGE_ROW_4_Right_4 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 19600 ) FN ;
+    - PHY_EDGE_ROW_5_Left_21 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 22400 ) FS ;
+    - PHY_EDGE_ROW_5_Right_5 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 22400 ) S ;
+    - PHY_EDGE_ROW_6_Left_22 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 25200 ) N ;
+    - PHY_EDGE_ROW_6_Right_6 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 25200 ) FN ;
+    - PHY_EDGE_ROW_7_Left_23 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 28000 ) FS ;
+    - PHY_EDGE_ROW_7_Right_7 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 28000 ) S ;
+    - PHY_EDGE_ROW_8_Left_24 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 30800 ) N ;
+    - PHY_EDGE_ROW_8_Right_8 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 30800 ) FN ;
+    - PHY_EDGE_ROW_9_Left_25 TAPCELL_X1 + SOURCE DIST + FIXED ( 6080 33600 ) FS ;
+    - PHY_EDGE_ROW_9_Right_9 TAPCELL_X1 + SOURCE DIST + FIXED ( 53580 33600 ) S ;
+    - _083_ INV_X1 ;
+    - _084_ INV_X1 ;
+    - _085_ INV_X1 ;
+    - _086_ INV_X1 ;
+    - _087_ INV_X1 ;
+    - _088_ INV_X1 ;
+    - _089_ INV_X1 ;
+    - _090_ NAND2_X1 ;
+    - _091_ XNOR2_X1 ;
+    - _092_ XOR2_X1 ;
+    - _093_ NOR2_X1 ;
+    - _094_ NAND2_X1 ;
+    - _095_ NOR2_X1 ;
+    - _096_ XOR2_X1 ;
+    - _097_ NAND2_X1 ;
+    - _098_ OR2_X1 ;
+    - _099_ AOI21_X1 ;
+    - _100_ OAI21_X1 ;
+    - _101_ OR3_X1 ;
+    - _102_ NOR3_X1 ;
+    - _103_ NOR2_X1 ;
+    - _104_ NAND2_X1 ;
+    - _105_ OAI21_X1 ;
+    - _106_ NOR3_X1 ;
+    - _107_ INV_X1 ;
+    - _108_ XNOR2_X1 ;
+    - _109_ AND3_X1 ;
+    - _110_ NAND2_X1 ;
+    - _111_ NOR2_X1 ;
+    - _112_ OAI21_X1 ;
+    - _113_ AND3_X1 ;
+    - _114_ AND3_X1 ;
+    - _115_ AND2_X1 ;
+    - _116_ NOR3_X1 ;
+    - _117_ NAND3_X1 ;
+    - _118_ OR2_X1 ;
+    - _119_ AOI22_X1 ;
+    - _120_ AOI22_X1 ;
+    - _121_ NAND4_X1 ;
+    - _122_ AOI21_X1 ;
+    - _123_ AOI21_X1 ;
+    - _124_ NAND3_X1 ;
+    - _125_ NOR2_X1 ;
+    - _126_ AND2_X1 ;
+    - _127_ XNOR2_X1 ;
+    - _128_ NAND3_X1 ;
+    - _129_ AOI21_X1 ;
+    - _130_ OAI221_X1 ;
+    - _131_ AOI222_X1 ;
+    - _132_ INV_X1 ;
+    - _133_ NOR3_X1 ;
+    - _134_ NOR2_X1 ;
+    - _135_ AOI21_X1 ;
+    - _136_ AND3_X1 ;
+    - _137_ NOR4_X1 ;
+    - _138_ AOI221_X1 ;
+    - _139_ OAI21_X1 ;
+    - _140_ NOR2_X1 ;
+    - _141_ NOR2_X1 ;
+    - _142_ NOR2_X1 ;
+    - _143_ NOR2_X1 ;
+    - _144_ XOR2_X1 ;
+    - _145_ AOI21_X1 ;
+    - _146_ AOI21_X1 ;
+    - _147_ AOI221_X1 ;
+    - _148_ OAI33_X1 ;
+    - _149_ AND2_X1 ;
+    - _150_ AND3_X1 ;
+    - _151_ OR3_X1 ;
+    - _152_ XNOR2_X1 ;
+    - _153_ NAND2_X1 ;
+    - _154_ NOR3_X1 ;
+    - _155_ NAND3_X1 ;
+    - _156_ AND2_X1 ;
+    - _157_ OAI211_X1 ;
+    - _158_ OR2_X1 ;
+    - _159_ AOI211_X1 ;
+    - _160_ AOI21_X1 ;
+    - _161_ DFF_X1 ;
+    - _162_ DFF_X1 ;
+    - _163_ DFF_X1 ;
+    - _164_ DFF_X1 ;
+    - _165_ DFF_X1 ;
+END COMPONENTS
+PINS 18 ;
+    - A[0] + NET A[0] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 36670 70 ) N ;
+    - A[1] + NET A[1] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 30590 70 ) N ;
+    - A[2] + NET A[2] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 33630 70 ) N ;
+    - A[3] + NET A[3] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 31350 70 ) N ;
+    - B[0] + NET B[0] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 28310 70 ) N ;
+    - B[1] + NET B[1] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 27550 70 ) N ;
+    - B[2] + NET B[2] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 26790 70 ) N ;
+    - B[3] + NET B[3] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 34390 70 ) N ;
+    - Cout + NET Cout + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 26030 70 ) N ;
+    - Y[0] + NET Y[0] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 25270 70 ) N ;
+    - Y[1] + NET Y[1] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 24510 70 ) N ;
+    - Y[2] + NET Y[2] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 32110 70 ) N ;
+    - Y[3] + NET Y[3] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 29070 70 ) N ;
+    - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 23750 70 ) N ;
+    - rst + NET rst + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 35910 70 ) N ;
+    - sel[0] + NET sel[0] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 32870 70 ) N ;
+    - sel[1] + NET sel[1] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 35150 70 ) N ;
+    - sel[2] + NET sel[2] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -70 -70 ) ( 70 70 )
+        + PLACED ( 29830 70 ) N ;
+END PINS
+NETS 101 ;
+    - A[0] ( PIN A[0] ) ( _139_ B2 ) ( _131_ A1 ) ( _098_ A2 ) ( _097_ A2 ) ( _086_ A ) + USE SIGNAL ;
+    - A[1] ( PIN A[1] ) ( _138_ C1 ) ( _130_ C2 ) ( _128_ A2 ) ( _120_ A1 ) ( _096_ B ) ( _095_ A2 )
+      ( _094_ A2 ) ( _085_ A ) + USE SIGNAL ;
+    - A[2] ( PIN A[2] ) ( _153_ A1 ) ( _131_ C2 ) ( _118_ A1 ) ( _115_ A2 ) ( _112_ B1 ) ( _092_ B )
+      ( _091_ B ) ( _090_ A2 ) + USE SIGNAL ;
+    - A[3] ( PIN A[3] ) ( _157_ C1 ) ( _155_ A2 ) ( _147_ C2 ) ( _144_ B ) ( _143_ A2 ) ( _119_ A1 )
+      ( _084_ A ) + USE SIGNAL ;
+    - B[0] ( PIN B[0] ) ( _124_ A1 ) ( _099_ B2 ) ( _098_ A1 ) ( _097_ A1 ) + USE SIGNAL ;
+    - B[1] ( PIN B[1] ) ( _128_ A1 ) ( _096_ A ) ( _095_ A1 ) ( _094_ A1 ) ( _093_ A1 ) + USE SIGNAL ;
+    - B[2] ( PIN B[2] ) ( _115_ A1 ) ( _112_ B2 ) ( _092_ A ) ( _091_ A ) ( _083_ A ) + USE SIGNAL ;
+    - B[3] ( PIN B[3] ) ( _155_ A1 ) ( _147_ C1 ) ( _144_ A ) ( _143_ A1 ) ( _142_ A1 ) + USE SIGNAL ;
+    - Cout ( PIN Cout ) ( _161_ Q ) + USE SIGNAL ;
+    - Y[0] ( PIN Y[0] ) ( _162_ Q ) + USE SIGNAL ;
+    - Y[1] ( PIN Y[1] ) ( _163_ Q ) + USE SIGNAL ;
+    - Y[2] ( PIN Y[2] ) ( _164_ Q ) + USE SIGNAL ;
+    - Y[3] ( PIN Y[3] ) ( _165_ Q ) + USE SIGNAL ;
+    - _000_ ( _164_ D ) ( _123_ ZN ) + USE SIGNAL ;
+    - _001_ ( _163_ D ) ( _134_ ZN ) + USE SIGNAL ;
+    - _002_ ( _162_ D ) ( _141_ ZN ) + USE SIGNAL ;
+    - _003_ ( _161_ D ) ( _149_ ZN ) + USE SIGNAL ;
+    - _004_ ( _165_ D ) ( _160_ ZN ) + USE SIGNAL ;
+    - _005_ ( _090_ A1 ) ( _083_ ZN ) + USE SIGNAL ;
+    - _006_ ( _142_ A2 ) ( _084_ ZN ) + USE SIGNAL ;
+    - _007_ ( _093_ A2 ) ( _085_ ZN ) + USE SIGNAL ;
+    - _008_ ( _124_ A2 ) ( _099_ B1 ) ( _086_ ZN ) + USE SIGNAL ;
+    - _009_ ( _149_ A1 ) ( _087_ ZN ) + USE SIGNAL ;
+    - _010_ ( _114_ A2 ) ( _109_ A2 ) ( _101_ A2 ) ( _088_ ZN ) + USE SIGNAL ;
+    - _011_ ( _137_ A3 ) ( _117_ A3 ) ( _116_ A3 ) ( _114_ A3 ) ( _089_ ZN ) + USE SIGNAL ;
+    - _012_ ( _150_ A1 ) ( _145_ B2 ) ( _090_ ZN ) + USE SIGNAL ;
+    - _013_ ( _108_ A ) ( _102_ A1 ) ( _100_ A ) ( _091_ ZN ) + USE SIGNAL ;
+    - _014_ ( _147_ B2 ) ( _146_ B2 ) ( _120_ B2 ) ( _092_ Z ) + USE SIGNAL ;
+    - _015_ ( _102_ A2 ) ( _100_ B1 ) ( _093_ ZN ) + USE SIGNAL ;
+    - _016_ ( _129_ B2 ) ( _105_ A ) ( _094_ ZN ) + USE SIGNAL ;
+    - _017_ ( _130_ B2 ) ( _105_ B1 ) ( _095_ ZN ) + USE SIGNAL ;
+    - _018_ ( _127_ A ) ( _124_ A3 ) ( _099_ A ) ( _096_ Z ) + USE SIGNAL ;
+    - _019_ ( _137_ A4 ) ( _136_ A1 ) ( _127_ B ) ( _105_ B2 ) ( _097_ ZN ) + USE SIGNAL ;
+    - _020_ ( _138_ B2 ) ( _136_ A2 ) ( _098_ ZN ) + USE SIGNAL ;
+    - _021_ ( _125_ A1 ) ( _102_ A3 ) ( _100_ B2 ) ( _099_ ZN ) + USE SIGNAL ;
+    - _022_ ( _150_ A2 ) ( _145_ B1 ) ( _104_ A1 ) ( _100_ ZN ) + USE SIGNAL ;
+    - _023_ ( _151_ A1 ) ( _148_ A1 ) ( _125_ A2 ) ( _103_ A1 ) ( _101_ ZN ) + USE SIGNAL ;
+    - _024_ ( _103_ A2 ) ( _102_ ZN ) + USE SIGNAL ;
+    - _025_ ( _104_ A2 ) ( _103_ ZN ) + USE SIGNAL ;
+    - _026_ ( _123_ B1 ) ( _104_ ZN ) + USE SIGNAL ;
+    - _027_ ( _147_ B1 ) ( _146_ B1 ) ( _108_ B ) ( _105_ ZN ) + USE SIGNAL ;
+    - _028_ ( _159_ C1 ) ( _131_ B2 ) ( _122_ B2 ) ( _107_ A ) ( _106_ ZN ) + USE SIGNAL ;
+    - _029_ ( _148_ B3 ) ( _107_ ZN ) + USE SIGNAL ;
+    - _030_ ( _122_ B1 ) ( _108_ ZN ) + USE SIGNAL ;
+    - _031_ ( _153_ A2 ) ( _131_ A2 ) ( _120_ A2 ) ( _109_ ZN ) + USE SIGNAL ;
+    - _032_ ( _154_ A2 ) ( _111_ A2 ) ( _110_ ZN ) + USE SIGNAL ;
+    - _033_ ( _138_ B1 ) ( _129_ A ) ( _112_ A ) ( _111_ ZN ) + USE SIGNAL ;
+    - _034_ ( _121_ A1 ) ( _112_ ZN ) + USE SIGNAL ;
+    - _035_ ( _138_ C2 ) ( _131_ C1 ) ( _119_ A2 ) ( _113_ ZN ) + USE SIGNAL ;
+    - _036_ ( _156_ A1 ) ( _129_ B1 ) ( _120_ B1 ) ( _114_ ZN ) + USE SIGNAL ;
+    - _037_ ( _147_ A ) ( _146_ A ) ( _119_ B1 ) ( _115_ ZN ) + USE SIGNAL ;
+    - _038_ ( _155_ A3 ) ( _128_ A3 ) ( _119_ B2 ) ( _116_ ZN ) + USE SIGNAL ;
+    - _039_ ( _157_ C2 ) ( _139_ B1 ) ( _130_ C1 ) ( _118_ A2 ) ( _117_ ZN ) + USE SIGNAL ;
+    - _040_ ( _121_ A2 ) ( _118_ ZN ) + USE SIGNAL ;
+    - _041_ ( _121_ A3 ) ( _119_ ZN ) + USE SIGNAL ;
+    - _042_ ( _121_ A4 ) ( _120_ ZN ) + USE SIGNAL ;
+    - _043_ ( _122_ A ) ( _121_ ZN ) + USE SIGNAL ;
+    - _044_ ( _123_ B2 ) ( _122_ ZN ) + USE SIGNAL ;
+    - _045_ ( _126_ A1 ) ( _124_ ZN ) + USE SIGNAL ;
+    - _046_ ( _126_ A2 ) ( _125_ ZN ) + USE SIGNAL ;
+    - _047_ ( _133_ A1 ) ( _126_ ZN ) + USE SIGNAL ;
+    - _048_ ( _131_ B1 ) ( _127_ ZN ) + USE SIGNAL ;
+    - _049_ ( _130_ A ) ( _128_ ZN ) + USE SIGNAL ;
+    - _050_ ( _130_ B1 ) ( _129_ ZN ) + USE SIGNAL ;
+    - _051_ ( _133_ A2 ) ( _130_ ZN ) + USE SIGNAL ;
+    - _052_ ( _132_ A ) ( _131_ ZN ) + USE SIGNAL ;
+    - _053_ ( _133_ A3 ) ( _132_ ZN ) + USE SIGNAL ;
+    - _054_ ( _134_ A2 ) ( _133_ ZN ) + USE SIGNAL ;
+    - _055_ ( _136_ A3 ) ( _135_ ZN ) + USE SIGNAL ;
+    - _056_ ( _140_ A1 ) ( _136_ ZN ) + USE SIGNAL ;
+    - _057_ ( _138_ A ) ( _137_ ZN ) + USE SIGNAL ;
+    - _058_ ( _139_ A ) ( _138_ ZN ) + USE SIGNAL ;
+    - _059_ ( _140_ A2 ) ( _139_ ZN ) + USE SIGNAL ;
+    - _060_ ( _141_ A2 ) ( _140_ ZN ) + USE SIGNAL ;
+    - _061_ ( _148_ A2 ) ( _142_ ZN ) + USE SIGNAL ;
+    - _062_ ( _154_ A3 ) ( _148_ B2 ) ( _143_ ZN ) + USE SIGNAL ;
+    - _063_ ( _156_ A2 ) ( _152_ A ) ( _150_ A3 ) ( _145_ A ) ( _144_ Z ) + USE SIGNAL ;
+    - _064_ ( _151_ A2 ) ( _148_ A3 ) ( _145_ ZN ) + USE SIGNAL ;
+    - _065_ ( _152_ B ) ( _146_ ZN ) + USE SIGNAL ;
+    - _066_ ( _148_ B1 ) ( _147_ ZN ) + USE SIGNAL ;
+    - _067_ ( _149_ A2 ) ( _148_ ZN ) + USE SIGNAL ;
+    - _068_ ( _151_ A3 ) ( _150_ ZN ) + USE SIGNAL ;
+    - _069_ ( _160_ B1 ) ( _151_ ZN ) + USE SIGNAL ;
+    - _070_ ( _159_ C2 ) ( _152_ ZN ) + USE SIGNAL ;
+    - _071_ ( _157_ A ) ( _153_ ZN ) + USE SIGNAL ;
+    - _072_ ( _158_ A1 ) ( _154_ ZN ) + USE SIGNAL ;
+    - _073_ ( _157_ B ) ( _155_ ZN ) + USE SIGNAL ;
+    - _074_ ( _158_ A2 ) ( _156_ ZN ) + USE SIGNAL ;
+    - _075_ ( _159_ A ) ( _157_ ZN ) + USE SIGNAL ;
+    - _076_ ( _159_ B ) ( _158_ ZN ) + USE SIGNAL ;
+    - _077_ ( _160_ B2 ) ( _159_ ZN ) + USE SIGNAL ;
+    - _078_ ( _165_ QN ) + USE SIGNAL ;
+    - _079_ ( _161_ QN ) + USE SIGNAL ;
+    - _080_ ( _162_ QN ) + USE SIGNAL ;
+    - _081_ ( _163_ QN ) + USE SIGNAL ;
+    - _082_ ( _164_ QN ) + USE SIGNAL ;
+    - clk ( PIN clk ) ( _165_ CK ) ( _164_ CK ) ( _163_ CK ) ( _162_ CK ) ( _161_ CK ) + USE SIGNAL ;
+    - rst ( PIN rst ) ( _160_ A ) ( _141_ A1 ) ( _134_ A1 ) ( _123_ A ) ( _087_ A ) + USE SIGNAL ;
+    - sel[0] ( PIN sel[0] ) ( _137_ A2 ) ( _135_ B1 ) ( _117_ A2 ) ( _116_ A2 ) ( _113_ A2 ) ( _110_ A1 )
+      ( _106_ A2 ) ( _088_ A ) + USE SIGNAL ;
+    - sel[1] ( PIN sel[1] ) ( _135_ A ) ( _113_ A3 ) ( _110_ A2 ) ( _109_ A3 ) ( _106_ A3 ) ( _101_ A3 )
+      ( _089_ A ) + USE SIGNAL ;
+    - sel[2] ( PIN sel[2] ) ( _154_ A1 ) ( _137_ A1 ) ( _135_ B2 ) ( _117_ A1 ) ( _116_ A1 ) ( _114_ A1 )
+      ( _113_ A1 ) ( _111_ A1 ) ( _109_ A1 ) ( _106_ A1 ) ( _101_ A1 ) + USE SIGNAL ;
+END NETS
+END DESIGN

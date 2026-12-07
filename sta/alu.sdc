@@ -1,0 +1,6 @@
+create_clock -name CLK -period 10.0 [get_ports clk]
+set_clock_uncertainty 0.2 [get_clocks CLK]
+set_input_delay 0.5 -clock CLK [get_ports {rst A[*] B[*] sel[*]}]
+set_output_delay 0.5 -clock CLK [get_ports {Y[*] Cout}]
+set_input_transition 0.1 [get_ports {rst A[*] B[*] sel[*]}]
+set_load 10.0 [get_ports {Y[*] Cout}]
