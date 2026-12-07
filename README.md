@@ -50,7 +50,7 @@ From behavioral Verilog RTL with 100% code-coverage verification to logic synthe
 
 ---
 
-## 🖼️ Stage-by-Stage Visual Results
+##  Stage-by-Stage Visual Results
 
 ### 1. RTL Simulation Waveform (`GTKWave`)
 ![Simulation Waveform](results/waveform.png)
