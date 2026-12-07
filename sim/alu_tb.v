@@ -22,11 +22,9 @@ module alu_tb;
         clk = 0; rst = 1; A = 4'b0000; B = 4'b0000; sel = 3'b000;
         #12 rst = 0;
 
-        // 1. Trigger default branch and return sel to 000 so sel[2] toggles 1->0
         sel = 3'bxxx; A = 4'b1111; B = 4'b1111; #10;
         sel = 3'b000; #10;
 
-        // 2. Test all 8 opcodes with corner cases
         for (i = 0; i < 8; i = i + 1) begin
             sel = i[2:0];
             A = 4'b0000; B = 4'b0000; #10; A = 4'b0000; B = 4'b0101; #10; A = 4'b0101; B = 4'b0000; #10;
@@ -37,7 +35,7 @@ module alu_tb;
             A = 4'b0001; B = 4'b1000; #10;
         end
 
-        // 3. Constrained-random stimulus across all opcodes to hit 100% truth-table combinations
+       
         for (i = 0; i < 64; i = i + 1) begin
             sel = i[2:0];
             A = $random;
@@ -45,9 +43,10 @@ module alu_tb;
             #10;
         end
 
-        // 4. Return sel to 000 and toggle reset
+      
         sel = 3'b000; rst = 1; #10;
         rst = 0; #10;
         $finish;
+        
     end
 endmodule
