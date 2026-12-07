@@ -1,10 +1,11 @@
-# 4-Bit Registered ALU — Complete RTL-to-GDSII Design Flow
 
-End-to-end open-source digital VLSI implementation of a **4-Bit Registered Arithmetic Logic Unit (`alu_4bit`)** targeting the **Nangate 45nm Open Cell Library**. Every stage—from behavioral Verilog RTL and 100% code-coverage verification to logic synthesis, static timing/power sign-off, and physical GDSII layout—was designed, scripted, and verified using open-source EDA tools.
+# 4-Bit Registered ALU — Complete RTL-to-GDSII Design Flow
+Start to end implementation of a **4-bit Arithmetic logic unit** with the **Nangate 45nm Open Cell Library**.
+From behavioral Verilog RTL with 100% code-coverage verification to logic synthesis, static timing/power sign-off, and physical GDSII layout everything were designed and verified using open-source EDA tools.
 
 ---
 
-## 🛠️ EDA Toolchain Used
+##  EDA Toolchain Used
 * **RTL Simulation & Waveforms**: `Icarus Verilog` (`iverilog`, `vvp`) & `GTKWave`
 * **Code Coverage Verification**: `Covered`
 * **Logic Synthesis & Optimization**: `Yosys` + Nangate 45nm `.lib`
@@ -14,7 +15,7 @@ End-to-end open-source digital VLSI implementation of a **4-Bit Registered Arith
 
 ---
 
-## ⚙️ Supported ALU Operations (`sel[2:0]`)
+##  ALU Operations (`sel[2:0]`)
 
 | Opcode (`sel`) | Operation | Behavioral Description | Carry Out (`Cout`) |
 | :---: | :--- | :--- | :---: |
@@ -29,7 +30,7 @@ End-to-end open-source digital VLSI implementation of a **4-Bit Registered Arith
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 * **`rtl/`** — Synthesizable behavioral Verilog RTL (`alu_4bit.v`) with synchronous reset and registered outputs (`Y[3:0]`, `Cout`).
 * **`sim/`** — Self-checking testbench (`alu_tb.v`), VCD waveform dump (`alu.vcd`), and coverage database (`alu.cdd`).
 * **`synth/`** — Yosys synthesis script (`synth.tcl`), mapped 45nm gate-level netlist (`alu_netlist.v`), and schematic diagrams.
@@ -39,7 +40,7 @@ End-to-end open-source digital VLSI implementation of a **4-Bit Registered Arith
 
 ---
 
-## 📊 Key Design & Sign-Off Metrics
+##  Key Design & Sign-Off Metrics
 * **Technology Library**: Nangate 45nm FreePDK
 * **Target Clock Frequency**: `100 MHz` (`10.0 ns` period)
 * **Code Coverage**: **100% Line, Toggle (`0→1` & `1→0`), and Combinational Logic Coverage**
